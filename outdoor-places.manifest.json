@@ -1,16 +1,16 @@
 {
-  "version": "2026-10-01",
-  "generatedAt": "2026-10-01T15:56:36.511Z",
-  "count": 33141,
-  "detailsCount": 13839,
-  "hotels": 2932,
-  "core": 7719,
-  "rest": 25422,
+  "version": "2026-11-01",
+  "generatedAt": "2026-11-01T14:39:41.505Z",
+  "count": 33045,
+  "detailsCount": 13738,
+  "hotels": 2958,
+  "core": 7594,
+  "rest": 25451,
   "shards": 64,
   "sources": {
-    "refugesInfo": 4869,
-    "datatourisme": 41663,
-    "overpass": 24825
+    "refugesInfo": 4706,
+    "datatourisme": 41325,
+    "overpass": 24725
   },
-  "accueilVelo": 3893
+  "accueilVelo": 3895
 }
